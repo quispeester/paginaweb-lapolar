@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>La Polar | Catálogo</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet" href="responsive.css">
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<div class="navbar">
+
+
+<div class="logo-container">
+
+<img src="img/logo.png" alt="Logo La Polar">
+
+
+<div class="logo-text">
+
+La Polar
+
+</div>
+
+
+</div>
+
+
+
+<button 
+class="menu-btn"
+id="menuBtn">
+
+☰
+
+</button>
+
+
+
+
+<nav 
+class="menu"
+id="menu">
+
+
+<a href="index.html">
+Inicio
+</a>
+
+
+<a href="catalogo.html">
+Catálogo
+</a>
+
+
+<a href="carrito.html">
+Carrito
+</a>
+
+
+<a href="index.html#visitanos">
+Contacto
+</a>
+
+
+</nav>
+
+
+</div>
+
+</header>
+
+
+
+
+
+<section>
+
+
+<h1 class="titulo">
+
+Catálogo
+
+</h1>
+
+
+
+
+<input 
+type="text"
+id="buscador"
+placeholder="Buscar producto">
+
+
+
+
+
+<div class="categorias">
+
+
+<button onclick="filtrarCategoria('Todos')">
+
+Todos
+
+</button>
+
+
+
+<button onclick="filtrarCategoria('Tortas')">
+
+Tortas
+
+</button>
+
+
+
+<button onclick="filtrarCategoria('Espressos')">
+
+Espressos
+
+</button>
+
+
+
+<button onclick="filtrarCategoria('Frappes')">
+
+Frappes
+
+</button>
+
+
+
+<button onclick="filtrarCategoria('Bubbas')">
+
+Bubbas
+
+</button>
+
+
+
+<button onclick="filtrarCategoria('Crepes')">
+
+Crepes
+
+</button>
+
+
+
+<button onclick="filtrarCategoria('Pasteleria')">
+
+Pastelería
+
+</button>
+
+
+
+<button onclick="filtrarCategoria('Paninis')">
+
+Paninis
+
+</button>
+
+
+
+<button onclick="filtrarCategoria('Combos')">
+
+Combos
+
+</button>
+
+
+
+</div>
+
+
+
+
+
+<div class="ordenar">
+
+
+<select onchange="ordenarProductos(this.value)">
+
+
+<option value="">
+
+Ordenar
+
+</option>
+
+
+<option value="menor">
+
+Menor precio
+
+</option>
+
+
+<option value="mayor">
+
+Mayor precio
+
+</option>
+
+
+<option value="az">
+
+Nombre A-Z
+
+</option>
+
+
+</select>
+
+
+</div>
+
+
+
+
+
+
+<div 
+class="productos-grid"
+id="productos">
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+<footer class="footer">
+
+
+<div class="footer-contenido">
+
+
+
+<div>
+
+<h3>
+La Polar
+</h3>
+
+<p>
+Café y pastelería artesanal.
+</p>
+
+</div>
+
+
+
+<div>
+
+<h3>
+Horarios
+</h3>
+
+<p>
+Lunes a sábado
+</p>
+
+<p>
+08:00 - 21:00
+</p>
+
+</div>
+
+
+
+<div>
+
+<h3>
+Ubicación
+</h3>
+
+<p>
+Oruro, Bolivia
+</p>
+
+</div>
+
+
+
+<div>
+
+<h3>
+Contacto
+</h3>
+
+<p>
+WhatsApp y redes sociales
+</p>
+
+</div>
+
+
+
+</div>
+
+
+
+<div class="footer-final">
+
+© 2026 La Polar
+
+</div>
+
+
+</footer>
+
+
+
+
+
+<script src="productos.js"></script>
+
+<script src="catalogo.js"></script>
+
+<script src="carrito.js"></script>
+
+<script src="menu.js"></script>
+
+
+</body>
+
+
+</html>

@@ -1,0 +1,324 @@
+@media(max-width:1200px){
+
+    .navbar{
+        padding:15px 4%;
+    }
+
+    .menu{
+        gap:20px;
+    }
+
+    .hero-box h1{
+        font-size:75px;
+    }
+
+    .productos-grid{
+        grid-template-columns:repeat(3,1fr);
+    }
+
+}
+
+
+
+@media(max-width:992px){
+
+    .productos-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+
+    .destacados{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+
+    .historia{
+        gap:30px;
+    }
+
+
+    .visitanos{
+        gap:30px;
+    }
+
+
+    .footer-contenido{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+
+
+
+@media(max-width:768px){
+
+
+    .navbar{
+
+        padding:12px 5%;
+
+    }
+
+
+    .logo-container{
+
+        gap:8px;
+
+    }
+
+
+    .logo-container img{
+
+        width:50px;
+        height:50px;
+
+    }
+
+
+    .logo-text{
+
+        font-size:32px;
+
+    }
+
+
+
+    .menu{
+
+        top:74px;
+
+        box-shadow:
+        0 10px 25px rgba(0,0,0,.15);
+
+    }
+
+
+    .menu a{
+
+        width:100%;
+
+        text-align:center;
+
+        padding:12px;
+
+    }
+
+
+
+    .hero{
+
+        min-height:80vh;
+
+        padding:20px;
+
+    }
+
+
+
+    .hero-box{
+
+        width:100%;
+
+        padding:35px 20px;
+
+    }
+
+
+
+    .hero-box h1{
+
+        font-size:50px;
+
+    }
+
+
+
+    .hero-box h2{
+
+        font-size:25px;
+
+    }
+
+
+
+    .hero-box p{
+
+        font-size:15px;
+
+    }
+
+
+
+    .titulo{
+
+        font-size:35px;
+
+    }
+
+
+
+    .productos-grid{
+
+        grid-template-columns:1fr;
+
+        gap:25px;
+
+    }
+
+
+
+    .producto img{
+
+        height:280px;
+
+    }
+
+
+
+    .categorias{
+
+        flex-direction:column;
+
+        width:100%;
+
+    }
+
+
+
+    .categorias button{
+
+        width:100%;
+
+    }
+
+
+
+    #buscador{
+
+        font-size:14px;
+
+    }
+
+
+
+    .item-carrito{
+
+        padding:20px;
+
+    }
+
+
+
+    .item-carrito img{
+
+        width:120px;
+
+        height:120px;
+
+    }
+
+
+
+    .cantidad{
+
+        justify-content:center;
+
+    }
+
+
+
+    .visitanos-info h2{
+
+        font-size:35px;
+
+    }
+
+
+
+    .footer{
+
+        padding:45px 5%;
+
+    }
+
+
+
+}
+
+
+
+
+
+@media(max-width:480px){
+
+
+    .logo-text{
+
+        font-size:26px;
+
+    }
+
+
+
+    .hero-box h1{
+
+        font-size:42px;
+
+    }
+
+
+
+    .hero-box h2{
+
+        font-size:22px;
+
+    }
+
+
+
+    .btn{
+
+        padding:13px 20px;
+
+    }
+
+
+
+    .producto img{
+
+        height:230px;
+
+    }
+
+
+
+    .producto h3{
+
+        font-size:24px;
+
+    }
+
+
+
+    .item-carrito h3{
+
+        font-size:24px;
+
+    }
+
+
+
+    .whatsapp{
+
+        right:15px;
+
+        bottom:15px;
+
+        padding:13px 18px;
+
+    }
+
+
+
+}
